@@ -1,0 +1,108 @@
+\usepackage{multicol}
+\usepackage{paracol}
+
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage[T1]{fontenc}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{titlesec}
+\usepackage{eso-pic}
+\usepackage{transparent}
+\usepackage{wrapfig}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{hyperref}
+\usepackage{everypage}
+\usepackage{caption, subcaption}
+\usepackage{booktabs}       % Professional table lines
+\usepackage{threeparttable} % Tables with notes
+\usepackage{array}          % Better column control
+\usepackage{pdflscape}
+%\usepackage[top=20mm,bottom=20mm,left=20mm,right=20mm]{geometry}
+\usepackage[a4paper,top=25mm,bottom=25mm,left=30mm,right=30mm]{geometry}
+
+\hypersetup{colorlinks=true, linkcolor=blue, urlcolor=blue}
+\setmainfont[
+Path = public/font/,
+UprightFont    = BreePeru_Regular.otf,
+BoldFont       = BreePeru_Bold.otf
+]{BreePeru}
+
+% Define Peru-inspired colors
+\definecolor{peruRed}{RGB}{190, 30, 45}      % Inspired by Peruvian flag
+\definecolor{peruGold}{RGB}{240, 180, 40}    % Inspired by Inca gold
+\definecolor{andeanBlue}{RGB}{45, 85, 155}   % Inspired by Andean skies
+\definecolor{sageGreen}{RGB}{75, 110, 80}    % Inspired by Sacred Valley
+\definecolor{terraCotta}{RGB}{200, 110, 70}  % Inspired by Andean pottery
+
+%\backgroundsetup{
+%	scale = 4,
+%	angle = 45,
+%	opacity = 0.9,
+%	contents = {\textsc{www.goperunow.com}},
+%	position = current page.center
+%}
+
+%\AddToShipoutPictureBG{%
+%	\begin{tikzpicture}[remember picture, overlay]
+%		\node[rotate=45, scale=4, text=peruRed!15, font=\bfseries\sffamily] 
+%		at (current page.center) {www.goperunow.com};
+%	\end{tikzpicture}%
+%}
+
+% Custom column types
+%\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+%\newcolumntype{L}[1]{>{\raggedright\arraybackslash\hspace{0pt}}p{#1}}
+
+
+%% Custom section formatting
+%\titleformat{\section}{\Large\bfseries\color{peruRed}}{}{0pt}{}
+%\titleformat{\subsection}{\large\bfseries\color{andeanBlue}}{}{0pt}{}
+
+%\newcommand\BackgroundPic{%
+%	\begin{tikzpicture}[remember picture,overlay]
+%		\node at (current page.center) {
+%			\includegraphics[width=\paperwidth,height=\paperheight]{public/img/GuruWalk.png}
+%		};
+%	\end{tikzpicture}%
+%}
+
+%\newcommand\BackgroundPic{%
+%	\begin{tikzpicture}[remember picture,overlay]
+%		% Nodo centrado en la página
+%		\node[opacity=0.1] at (current page.center) {
+%			\includegraphics[scale=0.5]{public/img/GuruWalk.png}
+%		};
+%	\end{tikzpicture}%
+%}
+%
+%
+%\AddEverypageHook{\BackgroundPic}
+
+\newcommand\BackgroundPic{%
+	\begin{tikzpicture}[remember picture,overlay]
+		\node[opacity=0.2] at (current page.center) {
+			\includegraphics[scale=0.5]{public/img/GuruWalk.png}
+		};
+	\end{tikzpicture}%
+}
+
+% Hook para todas las páginas excepto la primera
+\AddEverypageHook{%
+	\ifnum\value{page}>1
+	\BackgroundPic
+	\fi
+}
+
+
+
+\title{Important information and pricing for our “Sacred Route of the Andes” horseback tour}
+\author{GO PERU NOW E.I.R.L.}
+
+
